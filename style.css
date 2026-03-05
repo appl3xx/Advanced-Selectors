@@ -1,0 +1,26 @@
+body{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: silver;
+}
+h1{
+    color:rgb(104, 104, 177)
+}
+a{
+    color:darkslategray
+}
+a:hover{
+    color:hotpink
+}
+ul>li{
+    font-weight: bold;
+}
+ul li:nth-child(2){
+    background-color: indianred;
+}
+ul li:before{
+    content:"🚀"
+}
+p:first-letter{
+font-size: 200%;
+color:lightgreen
+}
